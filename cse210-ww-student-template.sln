@@ -59,21 +59,27 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Sandbox Examples", "Sandbox
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Sandbox Week02 Folder", "Sandbox Week02 Folder", "{CB2A4AE8-4DA0-3889-5744-F00AF0F7C4EC}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Sandbox Week02", "sandbox\Sandbox\Week02\Week02\Week02.csproj", "{EE5AADC6-A782-4707-834F-69BC32A99AAA}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Week02", "sandbox\Sandbox\Week02\Week02\Week02.csproj", "{EE5AADC6-A782-4707-834F-69BC32A99AAA}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "week05--use-program-main", "sandbox\Sandbox\week05--use-program-main\week05--use-program-main.csproj", "{53D324AA-D03B-4BB5-B29D-D3A1EF9D77B2}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Sandbox Week04", "sandbox\Sandbox\week04\week04.csproj", "{7D24FDD0-9E46-4FB7-8D39-32AE0EB2152D}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "week04", "sandbox\Sandbox\week04\week04.csproj", "{7D24FDD0-9E46-4FB7-8D39-32AE0EB2152D}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Sandbox Week03 Folder", "Sandbox Week03 Folder", "{37C91CF1-A63A-F988-F58D-ED3524890456}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Sandbox Week03", "sandbox\Sandbox\week03\Week03\Week03.csproj", "{F08C92E4-1C8A-4320-8268-1249EEFDBE73}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Week03", "sandbox\Sandbox\week03\Week03\Week03.csproj", "{F08C92E4-1C8A-4320-8268-1249EEFDBE73}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Sandbox Mindfulness", "sandbox\Sandbox\week05\Mindfulness\Mindfulness.csproj", "{AFA9EE82-833A-4108-9EFE-0DAA50AFCEF4}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Mindfulness", "sandbox\Sandbox\week05\Mindfulness\Mindfulness.csproj", "{AFA9EE82-833A-4108-9EFE-0DAA50AFCEF4}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Mindfulness.Desktop", "sandbox\Sandbox\week05\Mindfulness\Desktop\Mindfulness.Desktop.csproj", "{8A2661B1-2B63-4242-B759-7C4B4FC7F0F2}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Mindfulness.Web", "sandbox\Sandbox\week05\Mindfulness\Web\Mindfulness.Web.csproj", "{244FF91D-7321-445D-AD32-A401E0B31C22}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "sandbox", "sandbox", "{3D40F055-384E-DE04-BB81-B7972E166B19}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Sandbox", "Sandbox", "{4E07D992-767B-A1D7-9797-47BC171FE7A3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "week06", "sandbox\Sandbox\week06\week06.csproj", "{F8AEF3E2-C938-4CE0-8A54-6F3F5B083940}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -385,6 +391,18 @@ Global
 		{244FF91D-7321-445D-AD32-A401E0B31C22}.Release|x64.Build.0 = Release|Any CPU
 		{244FF91D-7321-445D-AD32-A401E0B31C22}.Release|x86.ActiveCfg = Release|Any CPU
 		{244FF91D-7321-445D-AD32-A401E0B31C22}.Release|x86.Build.0 = Release|Any CPU
+		{F8AEF3E2-C938-4CE0-8A54-6F3F5B083940}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F8AEF3E2-C938-4CE0-8A54-6F3F5B083940}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F8AEF3E2-C938-4CE0-8A54-6F3F5B083940}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{F8AEF3E2-C938-4CE0-8A54-6F3F5B083940}.Debug|x64.Build.0 = Debug|Any CPU
+		{F8AEF3E2-C938-4CE0-8A54-6F3F5B083940}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{F8AEF3E2-C938-4CE0-8A54-6F3F5B083940}.Debug|x86.Build.0 = Debug|Any CPU
+		{F8AEF3E2-C938-4CE0-8A54-6F3F5B083940}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F8AEF3E2-C938-4CE0-8A54-6F3F5B083940}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F8AEF3E2-C938-4CE0-8A54-6F3F5B083940}.Release|x64.ActiveCfg = Release|Any CPU
+		{F8AEF3E2-C938-4CE0-8A54-6F3F5B083940}.Release|x64.Build.0 = Release|Any CPU
+		{F8AEF3E2-C938-4CE0-8A54-6F3F5B083940}.Release|x86.ActiveCfg = Release|Any CPU
+		{F8AEF3E2-C938-4CE0-8A54-6F3F5B083940}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -418,6 +436,8 @@ Global
 		{AFA9EE82-833A-4108-9EFE-0DAA50AFCEF4} = {DE82C723-4B83-0ED8-A4E0-2E1C71F31305}
 		{8A2661B1-2B63-4242-B759-7C4B4FC7F0F2} = {DE82C723-4B83-0ED8-A4E0-2E1C71F31305}
 		{244FF91D-7321-445D-AD32-A401E0B31C22} = {DE82C723-4B83-0ED8-A4E0-2E1C71F31305}
+		{4E07D992-767B-A1D7-9797-47BC171FE7A3} = {3D40F055-384E-DE04-BB81-B7972E166B19}
+		{F8AEF3E2-C938-4CE0-8A54-6F3F5B083940} = {4E07D992-767B-A1D7-9797-47BC171FE7A3}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {F0FE697C-A888-4331-AE3F-A57311A5E554}
